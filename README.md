@@ -12,6 +12,26 @@ Additionally, it facilitates efficient tracking of public health trends and reso
 
 <img width="1167" alt="Screenshot 2024-08-06 at 4 44 07 PM" src="https://github.com/user-attachments/assets/6a96fa28-e012-4ee1-812f-d1a8c7f744a6">
 
+## Using this Template
+
+To use this template for your own organization and site:
+
+### 1. Search and Replace Variables
+This repository uses placeholder variables. You should do a global search and replace across the entire repository (including `pom.xml`, `.json`, `.sh`, `.yml` and `.md` files) to configure it for your context:
+- Replace `{org}` with your organization's acronym or short name.
+- Replace `{country-name}` with the target country or region.
+- Replace `{site-name}` with the specific clinic or hospital name.
+
+### 2. Rename Template Directories
+Rename the template directories to match your target configurations and update their respective references in the root `pom.xml`:
+- Rename `countries/<country-template>` to `countries/your-country-name`
+- Rename `sites/<site-template>` to `sites/your-site-name`
+
+### 3. Where to Make Changes
+- **Distro Level (`distro/`)**: Update organization-wide defaults, core OpenMRS modules, and base frontend configurations.
+- **Country Level (`countries/your-country-name/`)**: Include country-wide metadata such as national guidelines, standard dictionaries, or regional concepts.
+- **Site Level (`sites/your-site-name/`)**: Customize the specific instance by updating the Initializer configurations inside `configs/openmrs/initializer_config/` (e.g., Locations, Users, Roles, Forms, concepts, billing).
+
 ## Integration with
 
 <div>
